@@ -43,7 +43,7 @@ def get_land_record(nib: str) -> LandRecord:
 
 
 @app.get(
-    "/api/v1/masterlis/{nib}",
+    "/api/v1/masterlists/{nib}",
     response_model=ImportMasterlist,
     summary="Get import masterlist",
     description="Retrieve the approved duty-free import masterlist and annual quotas for a business NIB.",
