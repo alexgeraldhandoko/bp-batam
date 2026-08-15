@@ -49,10 +49,9 @@ python3 -m pytest
 
 ## DataMaster demo
 
-DataMaster's local “Connect GitHub repository” action maps the demo URL
-`https://github.com/demo-government/bp-batam-api` to this repository fixture.
+DataMaster's local “Connect GitHub repository” action maps
+`https://github.com/alexgeraldhandoko/bp-batam.git` to this repository fixture.
 It parses the FastAPI route decorators from `src/`, discovers the API method,
 path, and description, and updates the Services catalog. Structural fields are
 always derived deterministically from code; an optional language model may
 improve descriptions when an API key is configured.
-
